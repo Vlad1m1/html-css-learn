@@ -1,0 +1,47 @@
+p {
+    color: orange;
+    width: 300px;
+    text-align: justify;
+}
+
+h1  {
+    color: green;
+}
+
+h2 {
+    color: deepskyblue;
+    font-style: italic;
+}
+
+h3 {
+    color: red;
+}
+
+table {
+    width: 400px;
+    height: 300px;
+}
+
+th {
+    text-align: left;
+    font-weight: normal;
+}
+
+td {
+    font-weight: bold;
+}
+
+.first {
+    color: #009E8E;
+}
+
+.second {
+    color: rgb(256, 134, 100);
+}
+
+.table {
+    width: 500px;
+    height: 300px;
+    border: solid black 1px;
+    text-align: left;
+}

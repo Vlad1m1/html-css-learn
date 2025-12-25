@@ -1,0 +1,39 @@
+h1 {
+    width: 500px;
+    text-align: center;
+    color: blue;
+    font-weight: bolder;
+}
+
+h2 {
+    width: 500px;
+    text-align: center;
+    font-weight: normal;
+    color: green;
+}
+
+i {
+    color: green;
+}
+
+p {
+    width: 500px;
+    text-indent: 30px;
+    font: 16px/1.5 Arial;
+    text-align: justify;
+}
+
+ul {
+    width: 400px;
+}
+
+i {
+    font-size: 30px;
+}
+ul {
+    font-size: 20px;
+}
+li {
+    color: red;
+    font-weight: bold;
+}
